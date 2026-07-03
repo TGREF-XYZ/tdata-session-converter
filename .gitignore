@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.session
+*.session-journal
+*.json
+tdata/
+tdata_out/
+account*
+.venv/
+venv/

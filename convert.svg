@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200" fill="none" role="img" aria-label="Convert Telegram accounts between tdata and session+json">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14141c"/>
+      <stop offset="1" stop-color="#0d0d13"/>
+    </linearGradient>
+    <style>
+      .mono2 { font-family: 'Geist Mono', ui-monospace, Consolas, monospace; }
+      @keyframes dashmove { to { stroke-dashoffset: -24; } }
+      @keyframes glowA { 0%,100% { opacity:.35 } 45%,55% { opacity:1 } }
+      @keyframes glowB { 0%,100% { opacity:1 } 45%,55% { opacity:.35 } }
+      @keyframes pulse { 0%,100% { r:3 } 50% { r:5 } }
+      .flow { stroke-dasharray: 8 6; animation: dashmove 1s linear infinite; }
+      .boxA { animation: glowA 3.4s ease-in-out infinite; }
+      .boxB { animation: glowB 3.4s ease-in-out infinite; }
+      .dot { animation: pulse 1.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="758" height="198" rx="14" fill="url(#bg2)" stroke="#ffffff22"/>
+
+  <!-- left: tdata -->
+  <g class="boxA" transform="translate(48,58)">
+    <rect x="0" y="0" width="200" height="84" rx="10" fill="#BFCEFF10" stroke="#BFCEFF55"/>
+    <!-- folder glyph -->
+    <path d="M22 30 h16 l6 7 h20 a4 4 0 0 1 4 4 v22 a4 4 0 0 1 -4 4 h-42 a4 4 0 0 1 -4 -4 v-29 a4 4 0 0 1 4 -4 z" fill="#BFCEFF" opacity=".9"/>
+    <text x="86" y="38" class="mono2" font-size="19" font-weight="600" fill="#ffffff">tdata</text>
+    <text x="86" y="58" class="mono2" font-size="11" fill="#ffffff77">Telegram Desktop</text>
+  </g>
+
+  <!-- right: session+json -->
+  <g class="boxB" transform="translate(512,58)">
+    <rect x="0" y="0" width="200" height="84" rx="10" fill="#ffffff0c" stroke="#ffffff33"/>
+    <!-- file glyph -->
+    <g transform="translate(22,24)" fill="none" stroke="#BFBFFF" stroke-width="2.5">
+      <path d="M4 2 h20 l12 12 v24 a2 2 0 0 1 -2 2 h-30 a2 2 0 0 1 -2 -2 v-36 a2 2 0 0 1 2 -2 z"/>
+      <path d="M24 2 v12 h12"/>
+    </g>
+    <text x="86" y="34" class="mono2" font-size="16" font-weight="600" fill="#ffffff">session</text>
+    <text x="86" y="52" class="mono2" font-size="16" font-weight="600" fill="#ffffff"><tspan fill="#BFCEFF">+</tspan>json</text>
+  </g>
+
+  <!-- flow lines between the two -->
+  <g stroke-width="2.5" fill="none">
+    <line class="flow" x1="256" y1="88" x2="504" y2="88" stroke="#BFCEFF88"/>
+    <line class="flow" x1="504" y1="112" x2="256" y2="112" stroke="#ffffff55"/>
+  </g>
+  <circle class="dot" cx="380" cy="88" r="3" fill="#BFCEFF"/>
+  <circle class="dot" cx="380" cy="112" r="3" fill="#ffffffaa"/>
+
+  <text x="380" y="44" text-anchor="middle" class="mono2" font-size="12" fill="#ffffff66">tgconvert</text>
+  <text x="380" y="170" text-anchor="middle" class="mono2" font-size="11" fill="#ffffff44">convert both ways · reuses the existing auth key · no re-login</text>
+</svg>
